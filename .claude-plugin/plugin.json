@@ -1,7 +1,15 @@
 {
   "name": "power-watch",
+  "displayName": "Power Watch",
   "version": "0.1.0",
   "description": "Warns you when a plugin update adds or changes what the plugin can do.",
+  "author": {
+    "name": "Munkkkk",
+    "url": "https://github.com/Munkkkk"
+  },
+  "homepage": "https://github.com/Munkkkk/power-watch",
+  "repository": "https://github.com/Munkkkk/power-watch",
   "license": "MIT",
+  "icon": "assets/icon.png",
   "types": "./types/index.d.ts"
 }
