@@ -1,0 +1,12 @@
+{
+  "name": "power-watch",
+  "description": "Know when a plugin update adds or changes what the plugin can do.",
+  "owner": { "name": "Munkkkk" },
+  "plugins": [
+    {
+      "name": "power-watch",
+      "source": "./",
+      "description": "Warns you when a plugin update adds or changes what the plugin can do."
+    }
+  ]
+}

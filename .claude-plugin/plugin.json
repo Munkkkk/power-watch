@@ -1,0 +1,7 @@
+{
+  "name": "power-watch",
+  "version": "0.1.0",
+  "description": "Warns you when a plugin update adds or changes what the plugin can do.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
